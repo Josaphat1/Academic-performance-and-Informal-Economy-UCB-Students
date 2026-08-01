@@ -5,9 +5,9 @@
 Ce projet analyse l'impact du travail informel sur la réussite académique (moyenne générale/validation des crédits) des étudiants de l'Université Catholique de Bukavu (UCB).
 
 ## 📊 Données & Méthodologie
-- **Collecte :** Enquête auprès de [Nombre] étudiants via KoboCollect.
+- **Collecte :** Enquête auprès de 384 étudiants via KoboCollect.
 - **Variables clés :**
-  - *Dépendante :* Performance académique (Note moyenne, statut de réussite).
+  - *Dépendante :* Performance académique mésurée par la moyenne générale annuelle.
   - *Indépendante d'intérêt :* Statut d'emploi informel (Heures travaillées/semaine, type d'activité).
   - *Contrôles :* Genre, niveau d'étude, revenu du ménage, assiduité.
 - **Modèle économétrique :** Régression linéaire (MCO) et modèle Logit binominal pour mesurer la probabilité de réussite.
